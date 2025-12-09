@@ -1,0 +1,225 @@
+/* ================================
+   DARK AGRO - TEMA COMPLETO
+   ================================ */
+
+/* Cores principais */
+:root {
+    --agro-green: #4CAF50;
+    --agro-green-dark: #2E7D32;
+    --agro-yellow: #C6FF00;
+    --agro-bg: #0e0f0f;
+    --agro-card: #151717;
+    --agro-card-hover: #1e2121;
+    --agro-text: #e8e8e8;
+    --agro-gray: #b3b3b3;
+}
+
+/* Corpo geral */
+body {
+    background: var(--agro-bg);
+    color: var(--agro-text);
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background: #090a0a;
+    border-bottom: 1px solid #1d1f1f;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.3rem;
+    color: var(--agro-green) !important;
+}
+
+.nav-link {
+    color: var(--agro-gray) !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--agro-green) !important;
+}
+
+/* Botões */
+.btn-primary {
+    background: var(--agro-green);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: var(--agro-green-dark);
+}
+
+.btn-outline-light:hover {
+    background: var(--agro-green);
+    color: #fff !important;
+}
+
+/* Cards */
+.card {
+    background: var(--agro-card);
+    border: 1px solid #1f2121;
+    color: var(--agro-text);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+.card:hover {
+    background: var(--agro-card-hover);
+}
+
+/* Inputs */
+.form-control {
+    background: #0d0e0e;
+    border: 1px solid #2a2c2c;
+    color: var(--agro-text);
+}
+
+.form-control:focus {
+    background: #111212;
+    color: #fff;
+    border-color: var(--agro-green);
+    box-shadow: 0 0 0 0.2rem rgba(76, 175, 80, 0.2);
+}
+
+/* Títulos */
+h1, h2, h3, h4, h5 {
+    color: var(--agro-green);
+}
+
+/* Footer */
+footer {
+    background: #090a0a;
+    color: var(--agro-gray);
+    border-top: 1px solid #1c1e1e;
+}
+
+/* Página de Login */
+.login-background {
+    background: url('/static/img/login-bg-dark.jpg') center/cover no-repeat;
+}
+
+.card-header {
+    background: #101111 !important;
+    border-bottom: 1px solid #1e2121;
+}
+
+/* Botão de Login */
+button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background: var(--agro-green);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    background: var(--agro-green-dark);
+}
+
+/* Dashboard */
+.dashboard-background {
+    background: linear-gradient(to bottom, #0d0e0e, #131515);
+}
+
+/* Cards do Dashboard */
+.transparent-card {
+    background: rgba(20, 22, 22, 0.65);
+    border: 1px solid #222424;
+}
+
+/* Tabelas */
+.table {
+    color: var(--agro-text);
+    background: var(--agro-card);
+}
+
+.table thead {
+    background: #111212;
+    color: var(--agro-green);
+}
+
+.table tbody tr:hover {
+    background: #1b1d1d;
+}
+
+/* Links */
+a {
+    color: var(--agro-green);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--agro-yellow);
+}
+
+/* Alerts */
+.alert-success {
+    background: #1b3d1b;
+    color: #c1ffc1;
+    border: 1px solid #275c27;
+}
+
+.alert-danger {
+    background: #3d1b1b;
+    color: #ffc1c1;
+    border: 1px solid #5c2727;
+}
+
+.alert-warning {
+    background: #3d391b;
+    color: #fff4c1;
+    border: 1px solid #5c5627;
+}
+
+/* Botões especiais */
+.btn-agro {
+    background: var(--agro-green);
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.btn-agro:hover {
+    background: var(--agro-green-dark);
+}
+
+/* Logo (texto) AgroVale */
+.logo-agrovale {
+    font-size: 2.2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: var(--agro-green);
+}
+
+/* Títulos da Home */
+.hero-title {
+    color: var(--agro-green);
+    font-size: 3rem;
+    text-shadow: 0 0 20px rgba(76, 255, 100, 0.25);
+}
+
+.hero-text {
+    color: var(--agro-gray);
+    font-size: 1.2rem;
+}
+
+/* Botão grande home */
+.btn-hero {
+    background: var(--agro-green);
+    padding: 14px 25px;
+    font-size: 1.1rem;
+    border-radius: 10px;
+}
+
+.btn-hero:hover {
+    background: var(--agro-green-dark);
+}
+

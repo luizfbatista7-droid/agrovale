@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block title %}Home - AgroVale{% endblock %}
+
+{% block body_class %}index-background{% endblock %}
+
+{% block content %}
+<!-- Conteúdo Principal: Seção Herói -->
+<div class="container-fluid text-dark text-center">
+    <h1 class="display-3">AgroVale S.A.</h1>
+    <p class="lead">Liderando a produção de grãos no Tocantins há mais de 15 anos.</p>
+    <a href="{{ url_for('about') }}" class="btn btn-primary btn-lg mt-3">Conheça Nossa História</a>
+</div>
+
+<!-- Seção de Serviços/Recursos -->
+<div class="container-fluid mt-5 mb-5">
+    <div class="text-center mb-5">
+        <h2>Nossa Atuação</h2>
+        <p class="lead">Da semente à colheita, nosso compromisso é com a eficiência e a qualidade.</p>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card text-center h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Produção de Grãos</h5>
+                    <p class="card-text">Somos especialistas na produção de soja e milho, utilizando tecnologia de ponta para garantir a máxima produtividade.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Processamento</h5>
+                    <p class="card-text">Contamos com infraestrutura moderna para o processamento e armazenamento de nossa produção, assegurando a qualidade do produto final.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Gestão Inovadora</h5>
+                    <p class="card-text">Bem-vindo ao nosso novo sistema de gestão, uma plataforma para otimizar o controle de nossos usuários e máquinas.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Seção Final de Call-to-Action -->
+<div class="container-fluid text-dark text-center">
+    <h2>Acesse o Sistema</h2>
+    <p class="lead">Nossos colaboradores podem acessar a plataforma de gestão para otimizar as operações do dia a dia.</p>
+    <a href="{{ url_for('login') }}" class="btn btn-success btn-lg mt-3">Entrar no Sistema</a>
+</div>
+{% endblock %}

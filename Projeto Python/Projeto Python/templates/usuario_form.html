@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Formulário Usuário - AgroVale{% endblock %}
+
+{% block content %}
+<div class="card p-4">
+  <h5>{{ user and 'Editar Usuário' or 'Adicionar Usuário' }}</h5>
+  <form method="POST">
+    <div class="row">
+      <div class="col-md-6 mb-3">
+        <label class="form-label">Nome</label>
+        <input name="nome" value="{{ user.nome if user else '' }}" class="form-control" required>
+      </div>
+      <div class="col-md-6 mb-3">
+        <label class="form-label">E-mail</label>
+        <input name="email" type="email" value="{{ user.email if user else '' }}" class="form-control" required>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-md-6 mb-3">
+        <label class="form-label">Cargo</label>
+        <input name="cargo" value="{{ user.cargo if user else '' }}" class="form-control" required>
+      </div>
+      <div class="col-md-6 mb-3">
+        <label class="form-label">Setor</label>
+        <input name="setor" value="{{ user.setor if user else '' }}" class="form-control" required>
+      </div>
+    </div>
+
+    {% if not user %}
+    <div class="mb-3">
+      <label class="form-label">Senha</label>
+      <input name="password" type="password" class="form-control" required>
+    </div>
+    {% endif %}
+
+    <div class="d-flex justify-content-end">
+      <button class="btn btn-primary">Salvar</button>
+    </div>
+  </form>
+</div>
+{% endblock %}

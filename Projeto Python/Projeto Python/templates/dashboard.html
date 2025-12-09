@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - AgroVale{% endblock %}
+
+{% block body_class %}dashboard-background{% endblock %}
+
+{% block content %}
+{% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+        {% for category, message in messages %}
+            <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                {{ message }}
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        {% endfor %}
+    {% endif %}
+{% endwith %}
+
+<div class="card p-5 mb-4 text-center transparent-card">
+    <div class="card-body">
+        <h1 class="display-5 fw-bold">Bem-vindo ao Sistema de Gestão AgroVale</h1>
+        <p class="fs-4">Utilize os menus abaixo para navegar pelo sistema e gerenciar os recursos da fazenda.</p>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Gerenciamento de Usuários</h5>
+                <p class="card-text">Adicione, edite e remova usuários do sistema.</p>
+                <a href="{{ url_for('list_users') }}" class="btn btn-primary">Ir para Usuários</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 mb-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Gerenciamento de Máquinas</h5>
+                <p class="card-text">Cadastre e monitore o status das máquinas agrícolas.</p>
+                <a href="{{ url_for('list_machines') }}" class="btn btn-primary">Ir para Máquinas</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

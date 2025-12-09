@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block title %}Contato - AgroVale{% endblock %}
+
+{% block body_class %}contato-background{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="card p-4 mb-5 text-center">
+        <div class="card-body">
+            <h1 class="display-4" style="color: #212529 !important;">Entre em Contato</h1>
+            <p class="lead" style="color: #212529 !important;">Ficou com alguma dúvida ou precisa de suporte? Entre em contato conosco!</p>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Endereço</h5>
+                    <p class="card-text">Rodovia TO-050, Km 10 <br> Zona Rural, Tocantins</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Telefone</h5>
+                    <p class="card-text">+55 (63) 9999-8888</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Email</h5>
+                    <p class="card-text">contato@agrovale.com.br</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card p-4 mt-4">
+        <div class="card-body">
+            <p class="lead text-center" style="color: #212529 !important;">Ou utilize o formulário abaixo para nos enviar uma mensagem:</p>
+            <form>
+                <div class="mb-3 text-start">
+                    <label for="nome" class="form-label">Seu Nome</label>
+                    <input type="text" class="form-control" id="nome" placeholder="Seu nome completo">
+                </div>
+                <div class="mb-3 text-start">
+                    <label for="email" class="form-label">Seu Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="nome@exemplo.com">
+                </div>
+                <div class="mb-3 text-start">
+                    <label for="mensagem" class="form-label">Mensagem</label>
+                    <textarea class="form-control" id="mensagem" rows="5" placeholder="Sua mensagem..."></textarea>
+                </div>
+                <div class="text-center">
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
